@@ -9,7 +9,9 @@
 
 ## History
 
-This directory was originally a claude.ai/design *project* (chat-built), not a *design system* — a user mis-click. The design work itself (all tokens, CSS, 27 components, hand-authored `.d.ts`/`.prompt.md`) was already complete and good; this sync is the corrective mechanical step of getting that content into the design-system upload shape and a real `PROJECT_TYPE_DESIGN_SYSTEM` project. Three empty duplicate "Design System" projects (besides the one this synced to, `4a529c11-94f4-484e-afdc-c3582e803e1c`) are leftover from that mis-click sequence and are safe to delete from the claude.ai/design UI.
+This directory was originally a claude.ai/design *project* (chat-built), not a *design system* — a user mis-click. The design work itself (all tokens, CSS, 27 components, hand-authored `.d.ts`/`.prompt.md`) was already complete and good; this sync is the corrective mechanical step of getting that content into the design-system upload shape and a real `PROJECT_TYPE_DESIGN_SYSTEM` project.
+
+First sync landed in `4a529c11-94f4-484e-afdc-c3582e803e1c`, one of three identically-named empty "Design System" duplicates from the mis-click sequence — all three were indistinguishable by name in the UI. While cleaning up the two empty duplicates, the user's third deletion caught the populated one too (no way to tell them apart visually without opening each). **Lesson: when create_project can't set a distinctive name up front, tell the user to open and check content before deleting any "Design System"-named row, not just count/pick by position.** Re-synced (no re-authoring or re-grading needed — `ds-bundle/` and all grades were already on disk/in git) into a fresh project created with the correct name from the start: **`9a3237ae-91d0-4169-998e-f498a013a929`, named "Cascadian"**. `.design-sync/config.json`'s `projectId` reflects this current target; if it ever goes stale again, `DesignSync(list_projects)` + re-run the close-out sequence from the existing `ds-bundle/` is the fast recovery path — no rebuild required.
 
 ## Re-sync risks
 
