@@ -1,0 +1,28 @@
+<!-- @dsCard group="Colors" viewport="700x175" subtitle="Same tokens, remapped. data-theme="dark" on any ancestor." name="Dark mode" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><title>Dark mode</title><link rel="stylesheet" href="../styles.css">
+<style>
+  body { padding: 18px 20px; background: var(--surface-page); }
+  .sw { display:flex; flex-direction:column; gap:6px; }
+  .chip { height:44px; border-radius: var(--radius-sm); border:1px solid var(--border-subtle); }
+  .cap { font-family: var(--font-mono); font-size:10px; letter-spacing:.06em; color: var(--text-tertiary); }
+  .cap b { display:block; color: var(--text-secondary); font-weight:500; }
+  
+</style>
+</head>
+<body>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--border-subtle)">
+   <div data-theme="light" style="background:var(--surface-page);padding:16px;display:flex;flex-direction:column;gap:10px">
+     <div class="label">light</div>
+     <div class="row" style="gap:8px"><button class="btn btn-primary btn-sm">Run</button><button class="btn btn-secondary btn-sm">Cancel</button><span class="badge badge-accent">12207</span></div>
+     <span class="status status-ok">verified</span>
+   </div>
+   <div data-theme="dark" style="background:var(--surface-page);padding:16px;display:flex;flex-direction:column;gap:10px">
+     <div class="label">dark</div>
+     <div class="row" style="gap:8px"><button class="btn btn-primary btn-sm">Run</button><button class="btn btn-secondary btn-sm">Cancel</button><span class="badge badge-accent">12207</span></div>
+     <span class="status status-ok">verified</span>
+   </div>
+ </div>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!-- @dsCard group="Components" viewport="700x380" name="Brand — logo, terminal, cascade" subtitle="Logo, CascadeRule, Terminal, Cascade, CascadeStep, ThemeToggle" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><title>Brand — logo, terminal, cascade</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { padding: 18px 20px; display:flex; flex-direction:column; gap:16px; }
+  .rowd { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+  .grp { display:flex; flex-direction:column; gap:8px; }
+</style>
+</head>
+<body>
+<div class="rowd" style="gap:28px">
+  <span class="brand"><span class="brand-mark" style="width:28px;height:28px"><svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><rect x="3" y="3" width="7" height="3" rx="1.5" opacity=".45"/><rect x="7" y="8" width="7" height="3" rx="1.5" opacity=".65"/><rect x="11" y="13" width="7" height="3" rx="1.5" opacity=".85"/><rect x="3" y="18" width="18" height="3" rx="1.5"/></svg></span><span class="brand-name" style="font-size:var(--text-xl)">Cascadian</span></span>
+  <span class="casc-rule" style="color:var(--accent)"><i></i></span>
+  <label class="switch"><input type="checkbox"><span class="label">dark</span></label>
+</div>
+<div class="term-bar"><span class="term-title">cascadian · verification</span></div>
+<div class="term">
+  <span class="term-line"><span class="term-prompt">❯</span> <span class="term-cmd">cascadian run 6.4 --agents 4</span></span>
+  <span class="term-line"><span class="term-dim">──</span> <span class="term-accent">ISO/IEC/IEEE 12207:2026</span> <span class="term-dim">· process group 6.4</span></span>
+  <span class="term-line"><span class="term-ok">  ✓</span> 6.4.1  requirements verification    <span class="term-dim">agent-01   1.8s</span></span>
+  <span class="term-line"><span class="term-prompt">  ▸</span> 6.4.3  implementation verification  <span class="term-dim">agent-03   running</span></span>
+  <span class="term-line"><span class="term-prompt">❯</span> <span class="term-caret"></span></span>
+</div>
+<div class="cascade">
+  <div class="casc-step casc-step-done" style="--depth:0"><span class="casc-id">6.4.1</span><span class="casc-name">Requirements verification</span><span class="status status-ok">recorded</span></div>
+  <div class="casc-step casc-step-active" style="--depth:1"><span class="casc-id">6.4.2</span><span class="casc-name">Design verification</span><span class="status status-run">running</span></div>
+  <div class="casc-step" style="--depth:2"><span class="casc-id">6.4.3</span><span class="casc-name">Implementation verification</span><span class="status">queued</span></div>
+</div>
+</body>
+</html>

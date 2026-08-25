@@ -1,0 +1,34 @@
+/* 4px base grid. The cascade motif lives here too: --step is the
+   horizontal offset one level of a cascade indents by. */
+:root {
+  --space-0:  0;
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+  --space-32: 128px;
+
+  --step: 20px;              /* one cascade indent */
+  --measure: 68ch;           /* max reading width */
+  --page-max: 1200px;
+  --gutter: var(--space-6);
+
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  --control-sm: 28px;
+  --control-md: 34px;
+  --control-lg: 42px;
+}

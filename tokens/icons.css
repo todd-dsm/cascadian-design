@@ -1,0 +1,25 @@
+/* Iconography — Phosphor Icons, loaded as a webfont from CDN.
+   No icon assets were provided with the brief, so this is a documented
+   substitution: Phosphor's regular weight matches the system's 1.5px hairline
+   feel and its duotone weight gives feature marks a second tone that maps
+   cleanly onto the accent ramp. Swap the @import if real icons arrive.
+
+     <i class="ph ph-play"></i>            interface icons, 1em, currentColor
+     <i class="ph-duotone ph-git-branch"></i>  feature marks only, 20px+
+*/
+@import url("https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css");
+@import url("https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css");
+@import url("https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css");
+
+:root {
+  --icon-sm: 14px;
+  --icon-md: 16px;
+  --icon-lg: 20px;
+  --icon-xl: 28px;
+}
+
+.ph, .ph-duotone, .ph-fill { line-height: 1; flex: none; }
+.icon-lg { font-size: var(--icon-lg); }
+.icon-xl { font-size: var(--icon-xl); }
+.icon-accent { color: var(--accent); }
+.ph-duotone.icon-accent { color: var(--accent); }

@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Figtree:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap");
+
+:root {
+  /* Display — Elms Sans ExtraBold (800). Carries the personality: wordmark,
+     hero headlines, big figures. A utilitarian geometric sans with open
+     apertures, circular bowls and low stroke contrast.
+     Google Fonts, SIL Open Font License.
+
+     Never below 20px. At 800 the round counters are tight, so give display
+     type room: large sizes and generous line height only.
+
+     Figtree is the fallback: same geometric-round skeleton, so a failed font
+     load degrades in shape rather than jumping to a grotesque. */
+  --font-display: "Elms Sans", "Figtree", "Avenir Next", "Century Gothic", system-ui, sans-serif;
+
+  /* UI / body — IBM Plex Sans. Everything readable. */
+  --font-sans: "IBM Plex Sans", -apple-system, "Segoe UI", Helvetica, sans-serif;
+
+  /* Code, terminal, labels, data. Cascadian is a CLI plugin first, so mono
+     is a primary voice here, not an afterthought. */
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}

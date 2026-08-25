@@ -1,0 +1,23 @@
+<!-- @dsCard group="Colors" viewport="700x190" subtitle="What components actually reference. One swap flips the whole system." name="Semantic surfaces" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><title>Semantic surfaces</title><link rel="stylesheet" href="../styles.css">
+<style>
+  body { padding: 18px 20px; background: var(--surface-page); }
+  .sw { display:flex; flex-direction:column; gap:6px; }
+  .chip { height:44px; border-radius: var(--radius-sm); border:1px solid var(--border-subtle); }
+  .cap { font-family: var(--font-mono); font-size:10px; letter-spacing:.06em; color: var(--text-tertiary); }
+  .cap b { display:block; color: var(--text-secondary); font-weight:500; }
+  
+</style>
+</head>
+<body>
+<div style="display:grid;grid-template-columns:repeat(6,1fr);gap:10px">
+   <div class="sw"><div class="chip" style="background:var(--surface-page)"></div><span class="cap">--surface-page</span></div><div class="sw"><div class="chip" style="background:var(--surface-raised)"></div><span class="cap">--surface-raised</span></div><div class="sw"><div class="chip" style="background:var(--surface-sunken)"></div><span class="cap">--surface-sunken</span></div><div class="sw"><div class="chip" style="background:var(--surface-inset)"></div><span class="cap">--surface-inset</span></div><div class="sw"><div class="chip" style="background:var(--surface-tint)"></div><span class="cap">--surface-tint</span></div><div class="sw"><div class="chip" style="background:var(--surface-inverse)"></div><span class="cap">--surface-inverse</span></div>
+ </div>
+ <div style="height:14px"></div>
+ <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:10px">
+   <div class="sw"><div class="chip" style="background:var(--text-primary)"></div><span class="cap">--text-primary</span></div><div class="sw"><div class="chip" style="background:var(--text-secondary)"></div><span class="cap">--text-secondary</span></div><div class="sw"><div class="chip" style="background:var(--text-tertiary)"></div><span class="cap">--text-tertiary</span></div><div class="sw"><div class="chip" style="background:var(--text-accent)"></div><span class="cap">--text-accent</span></div><div class="sw"><div class="chip" style="background:var(--border-default)"></div><span class="cap">--border-default</span></div><div class="sw"><div class="chip" style="background:var(--accent)"></div><span class="cap">--accent</span></div>
+ </div>
+</body>
+</html>

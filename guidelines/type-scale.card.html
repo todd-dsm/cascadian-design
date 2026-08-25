@@ -1,0 +1,28 @@
+<!-- @dsCard group="Type" viewport="700x150" subtitle="1.25 ratio anchored at 15px, plus two dense steps below. Shown at true size." name="Type scale" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><title>Type scale</title><link rel="stylesheet" href="../styles.css">
+<style>
+  body { padding: 16px 20px; background: var(--surface-page); }
+  .scale { display: flex; align-items: baseline; gap: 14px; }
+  .step { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+  .glyph { font-family: var(--font-display); font-weight: 800; line-height: 1; letter-spacing: var(--tracking-display); }
+  .cap { font-family: var(--font-mono); font-size: 9px; letter-spacing: .05em; color: var(--text-tertiary); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="scale">
+  <div class="step"><span class="glyph" style="font-size:71px">Aa</span><span class="cap">6xl · 71</span></div>
+  <div class="step"><span class="glyph" style="font-size:57px">Aa</span><span class="cap">5xl · 57</span></div>
+  <div class="step"><span class="glyph" style="font-size:46px">Aa</span><span class="cap">4xl · 46</span></div>
+  <div class="step"><span class="glyph" style="font-size:37px">Aa</span><span class="cap">3xl · 37</span></div>
+  <div class="step"><span class="glyph" style="font-size:29px">Aa</span><span class="cap">2xl · 29</span></div>
+  <div class="step"><span class="glyph" style="font-size:23px">Aa</span><span class="cap">xl · 23</span></div>
+  <div class="step"><span class="glyph" style="font-size:19px">Aa</span><span class="cap">lg · 19</span></div>
+  <div class="step"><span class="glyph" style="font-size:15px">Aa</span><span class="cap">md · 15</span></div>
+  <div class="step"><span class="glyph" style="font-size:13px">Aa</span><span class="cap">sm · 13</span></div>
+  <div class="step"><span class="glyph" style="font-size:12px">Aa</span><span class="cap">xs · 12</span></div>
+  <div class="step"><span class="glyph" style="font-size:11px">Aa</span><span class="cap">2xs · 11</span></div>
+</div>
+</body>
+</html>

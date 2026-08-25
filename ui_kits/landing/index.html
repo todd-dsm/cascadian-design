@@ -1,0 +1,144 @@
+<!-- @dsCard group="Marketing" viewport="1280x700" name="Landing page" subtitle="Hero, terminal proof, process groups, install." -->
+<!-- @startingPoint section="Cascadian" subtitle="Marketing landing page" viewport="1280x900" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cascadian — standards-based agent coordination for Claude Code</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  .hero { padding: var(--space-24) 0 var(--space-20); }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--space-16); align-items: center; }
+  .sec { padding: var(--space-20) 0; border-top: 1px solid var(--border-subtle); }
+  .sec-hd { display: flex; align-items: center; gap: var(--space-4); margin-bottom: var(--space-10); }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+  .feat { display: flex; flex-direction: column; gap: var(--space-3); }
+  .feat i { font-size: var(--icon-xl); color: var(--accent); }
+  .feat h3 { font-size: var(--text-lg); letter-spacing: var(--tracking-tight); }
+  .grp { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-5); border-radius: var(--radius-lg); background: var(--surface-sunken); }
+  .grp b { font-family: var(--font-display); font-weight: var(--weight-display); font-size: var(--text-2xl); letter-spacing: var(--tracking-display); line-height: 1; }
+  .install { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-4) var(--space-5); border-radius: var(--radius-lg); background: var(--term-bg); }
+  .install code { font-family: var(--font-mono); font-size: var(--text-md); color: var(--gray-100); }
+  footer { padding: var(--space-12) 0 var(--space-20); border-top: 1px solid var(--border-subtle); }
+  @media (max-width: 900px) { .hero-grid, .grid3 { grid-template-columns: 1fr; } .grid4 { grid-template-columns: repeat(2,1fr); } }
+</style>
+</head>
+<body>
+
+<nav class="nav" style="position:sticky;top:0;z-index:20">
+  <a class="brand" href="#"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><rect x="3" y="3" width="7" height="3" rx="1.5" opacity=".45"/><rect x="7" y="8" width="7" height="3" rx="1.5" opacity=".65"/><rect x="11" y="13" width="7" height="3" rx="1.5" opacity=".85"/><rect x="3" y="18" width="18" height="3" rx="1.5"/></svg></span><span class="brand-name">Cascadian</span></a>
+  <span class="grow"></span>
+  <div class="nav-links">
+    <a class="nav-link" href="#how">How it works</a>
+    <a class="nav-link" href="#standard">The standard</a>
+    <a class="nav-link" href="#install">Docs</a>
+  </div>
+  <label class="switch"><input type="checkbox" id="mode"><span class="label">dark</span></label>
+  <button class="btn btn-primary btn-sm">Install</button>
+</nav>
+
+<div class="page">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="stack" style="gap:var(--space-6)">
+        <div class="row" style="gap:var(--space-4)">
+          <span class="casc-rule" style="color:var(--accent)"><i></i></span>
+          <span class="label">a claude code plugin</span>
+        </div>
+        <h1 class="display" style="font-size:var(--text-5xl)">Agent teams that follow a real standard.</h1>
+        <p class="measure muted" style="font-size:var(--text-lg)">Cascadian coordinates your Claude Code agents against ISO/IEC/IEEE 12207:2026 software life cycle processes. Every handoff has a named owner, a defined entry condition, and a recorded outcome.</p>
+        <div class="row" style="gap:var(--space-3);flex-wrap:wrap">
+          <button class="btn btn-primary btn-lg"><i class="ph ph-download-simple"></i>Install plugin</button>
+          <button class="btn btn-secondary btn-lg">Read the process map</button>
+        </div>
+        <div class="row" style="gap:var(--space-5);flex-wrap:wrap">
+          <span class="status status-ok">works with any repo</span>
+          <span class="status status-ok">no service to run</span>
+          <span class="status status-ok">outcomes as plain JSON</span>
+        </div>
+      </div>
+      <div>
+        <div class="term-bar"><span class="term-title">cascadian · verification</span></div>
+        <div class="term">
+          <span class="term-line"><span class="term-prompt">❯</span> <span class="term-cmd">cascadian run 6.4 --agents 4</span></span>
+          <span class="term-line"><span class="term-dim">──</span> <span class="term-accent">ISO/IEC/IEEE 12207:2026</span> <span class="term-dim">· strict</span></span>
+          <span class="term-line"><span class="term-ok">  ✓</span> 6.4.1  requirements    <span class="term-dim">agent-01  1.8s</span></span>
+          <span class="term-line"><span class="term-ok">  ✓</span> 6.4.2  design          <span class="term-dim">agent-02  4.1s</span></span>
+          <span class="term-line"><span class="term-prompt">  ▸</span> 6.4.3  implementation  <span class="term-dim">agent-03  running</span></span>
+          <span class="term-line"><span class="term-dim">  ·</span> 6.4.4  integration     <span class="term-dim">queued</span></span>
+          <span class="term-line"><span class="term-prompt">❯</span> <span class="term-caret"></span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="sec-hd"><span class="label">how it works</span><span class="grow"></span></div>
+    <div class="grid3">
+      <div class="feat"><i class="ph-duotone ph-list-checks"></i><h3>Processes, not prompts</h3><p class="card-body">A run is a chain of numbered life cycle processes. Each one names its inputs, its agent role, and what counts as done.</p></div>
+      <div class="feat"><i class="ph-duotone ph-users-three"></i><h3>Roles, not personas</h3><p class="card-body">Planner, implementer, verifier, reviewer. Roles come from the standard, so a team member and an agent read the same map.</p></div>
+      <div class="feat"><i class="ph-duotone ph-seal-check"></i><h3>Outcomes, not transcripts</h3><p class="card-body">Every process writes a signed outcome record to your repo. That's the audit trail, and it's plain JSON.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="sec-hd"><span class="label">the cascade</span><span class="faint" style="font-size:var(--text-sm)">small aligned decisions compound</span></div>
+    <div class="hero-grid" style="gap:var(--space-12)">
+      <div class="cascade">
+        <div class="casc-step casc-step-done" style="--depth:0"><span class="casc-id">6.4.1</span><span class="casc-name">Requirements verification</span><span class="status status-ok">recorded</span></div>
+        <div class="casc-step casc-step-done" style="--depth:1"><span class="casc-id">6.4.2</span><span class="casc-name">Design verification</span><span class="status status-ok">recorded</span></div>
+        <div class="casc-step casc-step-active" style="--depth:2"><span class="casc-id">6.4.3</span><span class="casc-name">Implementation verification</span><span class="status status-run">running</span></div>
+        <div class="casc-step" style="--depth:3"><span class="casc-id">6.4.4</span><span class="casc-name">Integration verification</span><span class="status">queued</span></div>
+      </div>
+      <div class="stack" style="gap:var(--space-4)">
+        <h2 class="display-md" style="font-size:var(--text-2xl)">Each step inherits what the last one proved.</h2>
+        <p class="measure muted">An agent starting 6.4.3 doesn't re-derive context from a chat log. It reads the recorded outcome of 6.4.2 — the finding list, the signature, the artifact paths — and starts from there.</p>
+        <div class="callout callout-accent"><i class="ph ph-info icon-lg"></i><span>Break the chain and the run reports non-conformant. That's the point.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="standard">
+    <div class="sec-hd"><span class="label">the standard</span><span class="faint" style="font-size:var(--text-sm)">ISO/IEC/IEEE 12207:2026</span></div>
+    <div class="grid4">
+      <div class="grp"><span class="label">6.2</span><b>Organizational</b><p class="card-body">Life cycle model management, infrastructure, portfolio, quality.</p></div>
+      <div class="grp"><span class="label">6.3</span><b>Project</b><p class="card-body">Planning, assessment and control, decision, risk, configuration.</p></div>
+      <div class="grp"><span class="label">6.4</span><b>Technical</b><p class="card-body">Requirements, architecture, design, implementation, verification.</p></div>
+      <div class="grp"><span class="label">6.5</span><b>Agreement</b><p class="card-body">Acquisition and supply between the parties to a project.</p></div>
+    </div>
+    <p class="measure faint" style="margin-top:var(--space-6);font-size:var(--text-sm)">Cascadian implements a profile of the standard, not the whole of it. The mapping between plugin commands and clause numbers is published in full.</p>
+  </section>
+
+  <section class="sec" id="install">
+    <div class="hero-grid" style="align-items:center">
+      <div class="stack" style="gap:var(--space-5)">
+        <h2 class="display" style="font-size:var(--text-3xl)">Two lines and a repo.</h2>
+        <p class="measure muted">Cascadian runs entirely inside Claude Code. No service, no account, no telemetry — outcome records are files in your working tree.</p>
+      </div>
+      <div class="stack" style="gap:var(--space-3)">
+        <div class="install"><i class="ph ph-terminal-window" style="color:var(--blue-300)"></i><code>claude plugin add cascadian</code><span class="grow"></span><button class="btn btn-ghost btn-icon btn-sm" aria-label="Copy" style="color:var(--gray-400)"><i class="ph ph-copy"></i></button></div>
+        <div class="install"><i class="ph ph-terminal-window" style="color:var(--blue-300)"></i><code>cascadian init</code><span class="grow"></span><button class="btn btn-ghost btn-icon btn-sm" aria-label="Copy" style="color:var(--gray-400)"><i class="ph ph-copy"></i></button></div>
+        <div class="row" style="gap:var(--space-3);margin-top:var(--space-2)"><span class="badge badge-outline">MIT</span><span class="badge badge-outline">v0.4.2</span><span class="faint" style="font-size:var(--text-xs)">requires Claude Code 2.1+</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="row" style="gap:var(--space-6);flex-wrap:wrap">
+      <span class="brand"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><rect x="3" y="3" width="7" height="3" rx="1.5" opacity=".45"/><rect x="7" y="8" width="7" height="3" rx="1.5" opacity=".65"/><rect x="11" y="13" width="7" height="3" rx="1.5" opacity=".85"/><rect x="3" y="18" width="18" height="3" rx="1.5"/></svg></span><span class="brand-name" style="font-size:var(--text-md)">Cascadian</span></span>
+      <span class="grow"></span>
+      <a class="nav-link" href="#">Docs</a><a class="nav-link" href="#">Process map</a><a class="nav-link" href="#">Changelog</a><a class="nav-link" href="#">GitHub</a>
+    </div>
+  </footer>
+</div>
+
+<script>
+const root = document.documentElement, box = document.getElementById('mode');
+box.checked = localStorage.getItem('casc-landing-theme') === 'dark';
+const apply = () => { root.dataset.theme = box.checked ? 'dark' : 'light'; localStorage.setItem('casc-landing-theme', root.dataset.theme); };
+box.addEventListener('change', apply); apply();
+</script>
+</body>
+</html>

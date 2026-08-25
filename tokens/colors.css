@@ -1,0 +1,180 @@
+/* Cascadian color system.
+   Every chromatic ramp is generated in OKLCH on ONE shared lightness+chroma
+   spine and differs only by hue angle. That is the whole rule: no ramp can
+   clash with another because none of them disagree about anything except hue.
+
+     blue   240  primary        — the cascade itself, interactive elements
+     teal   200  secondary      — analogous to blue; supporting accent
+     amber   60  signal         — direct complement of 240; warnings, highlights
+     green  145  success
+     red     25  danger
+     gray   250  neutral spine (chroma near zero, same family as blue) */
+
+:root {
+  --spine-c: 0.14;
+
+  /* ---- Neutrals — cool gray, hue 250 ---- */
+  --gray-0:    oklch(1     0     250);
+  --gray-50:   oklch(0.985 0.003 250);
+  --gray-100:  oklch(0.965 0.005 250);
+  --gray-200:  oklch(0.925 0.007 250);
+  --gray-300:  oklch(0.872 0.009 250);
+  --gray-400:  oklch(0.755 0.012 250);
+  --gray-500:  oklch(0.635 0.014 250);
+  --gray-600:  oklch(0.520 0.014 250);
+  --gray-700:  oklch(0.415 0.013 250);
+  --gray-800:  oklch(0.305 0.012 250);
+  --gray-900:  oklch(0.225 0.011 250);
+  --gray-950:  oklch(0.165 0.010 250);
+  --gray-1000: oklch(0.125 0.009 250);
+
+  /* ---- Blue — primary, hue 240 ---- */
+  --blue-100: oklch(0.955 0.020 240);
+  --blue-200: oklch(0.900 0.045 240);
+  --blue-300: oklch(0.820 0.075 240);
+  --blue-400: oklch(0.720 0.110 240);
+  --blue-500: oklch(0.620 0.140 240);
+  --blue-600: oklch(0.545 0.140 240);
+  --blue-700: oklch(0.465 0.125 240);
+  --blue-800: oklch(0.385 0.100 240);
+  --blue-900: oklch(0.300 0.075 240);
+
+  /* ---- Teal — secondary, hue 200 ---- */
+  --teal-100: oklch(0.955 0.020 200);
+  --teal-200: oklch(0.900 0.045 200);
+  --teal-300: oklch(0.820 0.075 200);
+  --teal-400: oklch(0.720 0.110 200);
+  --teal-500: oklch(0.620 0.140 200);
+  --teal-600: oklch(0.545 0.140 200);
+  --teal-700: oklch(0.465 0.125 200);
+  --teal-800: oklch(0.385 0.100 200);
+  --teal-900: oklch(0.300 0.075 200);
+
+  /* ---- Amber — signal, hue 60 (complement of 240) ---- */
+  --amber-100: oklch(0.955 0.020 60);
+  --amber-200: oklch(0.900 0.045 60);
+  --amber-300: oklch(0.820 0.075 60);
+  --amber-400: oklch(0.720 0.110 60);
+  --amber-500: oklch(0.620 0.140 60);
+  --amber-600: oklch(0.545 0.140 60);
+  --amber-700: oklch(0.465 0.125 60);
+  --amber-800: oklch(0.385 0.100 60);
+  --amber-900: oklch(0.300 0.075 60);
+
+  /* ---- Green — success, hue 145 ---- */
+  --green-100: oklch(0.955 0.020 145);
+  --green-300: oklch(0.820 0.075 145);
+  --green-500: oklch(0.620 0.140 145);
+  --green-600: oklch(0.545 0.140 145);
+  --green-700: oklch(0.465 0.125 145);
+  --green-900: oklch(0.300 0.075 145);
+
+  /* ---- Red — danger, hue 25 ---- */
+  --red-100: oklch(0.955 0.020 25);
+  --red-300: oklch(0.820 0.075 25);
+  --red-500: oklch(0.620 0.140 25);
+  --red-600: oklch(0.545 0.140 25);
+  --red-700: oklch(0.465 0.125 25);
+  --red-900: oklch(0.300 0.075 25);
+}
+
+/* ============================================================
+   Semantic aliases. Components reference ONLY these, never the
+   ramps directly — that is what makes dark mode a single swap.
+   ============================================================ */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --surface-page:    var(--gray-50);
+  --surface-raised:  var(--gray-0);
+  --surface-sunken:  var(--gray-100);
+  --surface-inset:   var(--gray-200);
+  --surface-inverse: var(--gray-950);
+  --surface-tint:    var(--blue-100);
+
+  --text-primary:    var(--gray-950);
+  --text-secondary:  var(--gray-700);
+  --text-tertiary:   var(--gray-500);
+  --text-inverse:    var(--gray-50);
+  --text-accent:     var(--blue-700);
+  --text-on-accent:  var(--gray-0);
+
+  --border-subtle:   var(--gray-200);
+  --border-default:  var(--gray-300);
+  --border-strong:   var(--gray-400);
+  --border-accent:   var(--blue-500);
+
+  --accent:          var(--blue-500);
+  --accent-hover:    var(--blue-600);
+  --accent-press:    var(--blue-700);
+  --accent-quiet:    var(--blue-100);
+  --accent-2:        var(--teal-600);
+  --accent-2-quiet:  var(--teal-100);
+  --signal:          var(--amber-600);
+  --signal-quiet:    var(--amber-100);
+
+  --status-ok:       var(--green-700);
+  --status-ok-quiet: var(--green-100);
+  --status-warn:       var(--amber-700);
+  --status-warn-quiet: var(--amber-100);
+  --status-error:       var(--red-700);
+  --status-error-quiet: var(--red-100);
+  --status-idle:       var(--gray-500);
+  --status-idle-quiet: var(--gray-200);
+
+  --focus-ring: var(--blue-500);
+
+  /* Terminal surface — same in both modes; a terminal is a terminal. */
+  --term-bg:   var(--gray-1000);
+  --term-text: var(--gray-200);
+  --term-dim:  var(--gray-500);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface-page:    var(--gray-1000);
+  --surface-raised:  var(--gray-950);
+  --surface-sunken:  oklch(0.145 0.010 250);
+  --surface-inset:   var(--gray-900);
+  --surface-inverse: var(--gray-50);
+  --surface-tint:    var(--blue-900);
+
+  --text-primary:    var(--gray-100);
+  --text-secondary:  var(--gray-400);
+  --text-tertiary:   var(--gray-500);
+  --text-inverse:    var(--gray-950);
+  --text-accent:     var(--blue-300);
+  --text-on-accent:  var(--gray-1000);
+
+  --border-subtle:   var(--gray-900);
+  --border-default:  var(--gray-800);
+  --border-strong:   var(--gray-700);
+  --border-accent:   var(--blue-400);
+
+  --accent:          var(--blue-400);
+  --accent-hover:    var(--blue-300);
+  --accent-press:    var(--blue-500);
+  --accent-quiet:    var(--blue-900);
+  --accent-2:        var(--teal-300);
+  --accent-2-quiet:  var(--teal-900);
+  --signal:          var(--amber-300);
+  --signal-quiet:    var(--amber-900);
+
+  --status-ok:       var(--green-300);
+  --status-ok-quiet: var(--green-900);
+  --status-warn:       var(--amber-300);
+  --status-warn-quiet: var(--amber-900);
+  --status-error:       var(--red-300);
+  --status-error-quiet: var(--red-900);
+  --status-idle:       var(--gray-500);
+  --status-idle-quiet: var(--gray-900);
+
+  --focus-ring: var(--blue-400);
+
+  --term-bg:   var(--gray-1000);
+  --term-text: var(--gray-200);
+  --term-dim:  var(--gray-500);
+}

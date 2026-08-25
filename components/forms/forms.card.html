@@ -1,0 +1,47 @@
+<!-- @dsCard group="Components" viewport="700x300" name="Forms — fields and choices" subtitle="Field, Input, Textarea, Select, Checkbox, Radio, Switch" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><title>Forms — fields and choices</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { padding: 18px 20px; display:flex; flex-direction:column; gap:16px; }
+  .rowd { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+  .grp { display:flex; flex-direction:column; gap:8px; }
+</style>
+</head>
+<body>
+<div class="rowd" style="align-items:flex-start;gap:20px">
+  <div class="grp" style="flex:1;min-width:220px">
+    <div class="field">
+      <label for="a">Process identifier</label>
+      <input class="input mono" id="a" value="6.4.2">
+      <span class="field-hint">ISO/IEC/IEEE 12207:2026 clause numbering.</span>
+    </div>
+    <div class="field">
+      <label for="b">Agent role</label>
+      <select class="select" id="b"><option>Verifier</option><option>Implementer</option></select>
+    </div>
+  </div>
+  <div class="grp" style="flex:1;min-width:220px">
+    <div class="field">
+      <label for="c">Outcome note</label>
+      <textarea class="textarea" id="c" placeholder="What was decided, and on what evidence…"></textarea>
+    </div>
+    <div class="field">
+      <label for="d">Artifact path</label>
+      <input class="input mono input-invalid" id="d" value="./doc/arch.md">
+      <span class="field-error">No artifact at that path.</span>
+    </div>
+  </div>
+</div>
+<div class="rowd" style="gap:22px">
+  <label class="check"><input type="checkbox" checked> Record outcome</label>
+  <label class="check"><input type="checkbox"> Notify reviewer</label>
+  <label class="check"><input type="radio" name="m" checked> Strict</label>
+  <label class="check"><input type="radio" name="m"> Advisory</label>
+  <label class="switch"><input type="checkbox" checked> Gate merges</label>
+  <label class="switch"><input type="checkbox"> Verbose log</label>
+</div>
+</body>
+</html>

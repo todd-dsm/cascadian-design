@@ -1,0 +1,60 @@
+<!-- @dsCard group="Components" viewport="700x320" name="Core — buttons, badges, cards" subtitle="Button, IconButton, Badge, Tag, Card, Kbd" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><title>Core — buttons, badges, cards</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { padding: 18px 20px; display:flex; flex-direction:column; gap:16px; }
+  .rowd { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+  .grp { display:flex; flex-direction:column; gap:8px; }
+</style>
+</head>
+<body>
+<div class="grp">
+  <span class="label">button · variants</span>
+  <div class="rowd">
+    <button class="btn btn-primary">Run process</button>
+    <button class="btn btn-secondary">Cancel</button>
+    <button class="btn btn-ghost">Skip</button>
+    <button class="btn btn-danger">Halt run</button>
+    <button class="btn btn-primary" disabled>Disabled</button>
+    <button class="btn btn-primary btn-icon" aria-label="Re-run"><i class="ph ph-arrow-clockwise"></i></button>
+    <button class="btn btn-ghost btn-icon" aria-label="More"><i class="ph ph-dots-three"></i></button>
+  </div>
+</div>
+<div class="grp">
+  <span class="label">button · sizes &amp; icon</span>
+  <div class="rowd">
+    <button class="btn btn-primary btn-sm"><i class="ph ph-play"></i>Small</button>
+    <button class="btn btn-primary"><i class="ph ph-play"></i>Medium</button>
+    <button class="btn btn-primary btn-lg"><i class="ph ph-play"></i>Large</button>
+  </div>
+</div>
+<div class="grp">
+  <span class="label">badge · tag · kbd</span>
+  <div class="rowd">
+    <span class="badge badge-accent">12207</span>
+    <span class="badge badge-ok">passed</span>
+    <span class="badge badge-warn">review</span>
+    <span class="badge badge-error">blocked</span>
+    <span class="badge badge-outline">draft</span>
+    <span class="badge">queued</span>
+    <span class="tag tag-accent">agent-03</span>
+    <span class="tag">verification</span>
+    <span class="rowd" style="gap:4px"><kbd class="kbd">⌘</kbd><kbd class="kbd">K</kbd></span>
+  </div>
+</div>
+<div class="rowd" style="align-items:stretch;gap:14px">
+  <div class="card" style="flex:1">
+    <div class="card-hd"><span class="card-title">6.4.2 Design verification</span><span class="badge badge-warn">review</span></div>
+    <p class="card-body">Two findings recorded against the architecture description.</p>
+    <div class="card-ft"><span class="badge">agent-02</span><span class="faint" style="font-size:var(--text-xs)">4.1s</span></div>
+  </div>
+  <a class="card card-link elev-sm" href="#" style="flex:1">
+    <div class="card-hd"><span class="card-title">Conformance report</span><i class="ph ph-arrow-up-right faint"></i></div>
+    <p class="card-body">Clickable card — accent border and a 1px lift on hover.</p>
+  </a>
+</div>
+</body>
+</html>

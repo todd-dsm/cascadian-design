@@ -1,0 +1,19 @@
+<!-- @dsCard group="Spacing" viewport="700x160" subtitle="4px base grid. --step (20px) is one cascade indent." name="Spacing scale" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><title>Spacing scale</title><link rel="stylesheet" href="../styles.css">
+<style>
+  body { padding: 18px 20px; background: var(--surface-page); }
+  .sw { display:flex; flex-direction:column; gap:6px; }
+  .chip { height:44px; border-radius: var(--radius-sm); border:1px solid var(--border-subtle); }
+  .cap { font-family: var(--font-mono); font-size:10px; letter-spacing:.06em; color: var(--text-tertiary); }
+  .cap b { display:block; color: var(--text-secondary); font-weight:500; }
+  
+</style>
+</head>
+<body>
+<div style="display:flex;align-items:flex-end;gap:10px">
+   <div class="sw"><div style="width:22px;height:calc(var(--space-1));background:var(--accent);border-radius:2px"></div><span class="cap">1</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-2));background:var(--accent);border-radius:2px"></div><span class="cap">2</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-3));background:var(--accent);border-radius:2px"></div><span class="cap">3</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-4));background:var(--accent);border-radius:2px"></div><span class="cap">4</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-5));background:var(--accent);border-radius:2px"></div><span class="cap">5</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-6));background:var(--accent);border-radius:2px"></div><span class="cap">6</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-8));background:var(--accent);border-radius:2px"></div><span class="cap">8</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-10));background:var(--accent);border-radius:2px"></div><span class="cap">10</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-12));background:var(--accent);border-radius:2px"></div><span class="cap">12</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-16));background:var(--accent);border-radius:2px"></div><span class="cap">16</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-20));background:var(--accent);border-radius:2px"></div><span class="cap">20</span></div><div class="sw"><div style="width:22px;height:calc(var(--space-24));background:var(--accent);border-radius:2px"></div><span class="cap">24</span></div>
+ </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!-- @dsCard group="Spacing" viewport="700x140" subtitle="Small and rational. 6px is the default for controls." name="Corner radii" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta charset="utf-8"><title>Corner radii</title><link rel="stylesheet" href="../styles.css">
+<style>
+  body { padding: 18px 20px; background: var(--surface-page); }
+  .sw { display:flex; flex-direction:column; gap:6px; }
+  .chip { height:44px; border-radius: var(--radius-sm); border:1px solid var(--border-subtle); }
+  .cap { font-family: var(--font-mono); font-size:10px; letter-spacing:.06em; color: var(--text-tertiary); }
+  .cap b { display:block; color: var(--text-secondary); font-weight:500; }
+  
+</style>
+</head>
+<body>
+<div style="display:flex;gap:14px">
+   <div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-xs)"></div><span class="cap"><b>xs</b>2px</span></div><div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-sm)"></div><span class="cap"><b>sm</b>3px</span></div><div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-md)"></div><span class="cap"><b>md</b>6px</span></div><div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-lg)"></div><span class="cap"><b>lg</b>10px</span></div><div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-xl)"></div><span class="cap"><b>xl</b>16px</span></div><div class="sw"><div style="width:74px;height:52px;background:var(--surface-inset);border:1px solid var(--border-default);border-radius:var(--radius-pill)"></div><span class="cap"><b>pill</b>999px</span></div>
+ </div>
+</body>
+</html>

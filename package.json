@@ -1,0 +1,7 @@
+{
+  "name": "cascadian-design",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cascadian design system components",
+  "main": "components/index.js"
+}

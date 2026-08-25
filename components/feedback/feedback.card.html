@@ -1,0 +1,43 @@
+<!-- @dsCard group="Components" viewport="700x330" name="Feedback — status, callouts, progress" subtitle="StatusDot, Callout, ProgressBar, Tooltip, Dialog" -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><title>Feedback — status, callouts, progress</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { padding: 18px 20px; display:flex; flex-direction:column; gap:16px; }
+  .rowd { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+  .grp { display:flex; flex-direction:column; gap:8px; }
+</style>
+</head>
+<body>
+<div class="grp">
+  <span class="label">status dot</span>
+  <div class="rowd" style="gap:18px">
+    <span class="status status-ok">recorded</span>
+    <span class="status status-run">running</span>
+    <span class="status status-warn">waiting</span>
+    <span class="status status-error">failed</span>
+    <span class="status">queued</span>
+  </div>
+</div>
+<div class="grp">
+  <span class="label">progress</span>
+  <div class="progress"><span style="width:62%"></span></div>
+  <div class="progress progress-indet"><span></span></div>
+</div>
+<div class="rowd" style="align-items:stretch;gap:12px">
+  <div class="callout callout-accent" style="flex:1"><i class="ph ph-info icon-lg"></i><span><span class="callout-title">Conformance mode on</span>Every handoff needs a recorded outcome.</span></div>
+  <div class="callout callout-warn" style="flex:1"><i class="ph ph-warning icon-lg"></i><span><span class="callout-title">Not countersigned</span>6.4.2 completed without a reviewer signature.</span></div>
+</div>
+<div class="rowd" style="gap:16px">
+  <span class="tip" tabindex="0"><span class="badge badge-accent">6.4.2</span><span class="tip-bubble">clause 6.4.2 · design verification</span></span>
+  <span class="faint" style="font-size:var(--text-xs)">← hover for the tooltip</span>
+</div>
+<div class="dialog elev-lg" style="max-width:380px">
+  <div class="dialog-title">Halt run 6.4?</div>
+  <p class="dialog-body">Four agents will stop. Recorded outcomes are kept.</p>
+  <div class="dialog-actions"><button class="btn btn-secondary btn-sm">Keep running</button><button class="btn btn-danger btn-sm">Halt</button></div>
+</div>
+</body>
+</html>

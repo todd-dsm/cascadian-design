@@ -1,0 +1,18 @@
+/* Elevation is quiet — a cool-tinted shadow plus a hairline border.
+   Dark mode drops shadow almost entirely and leans on border contrast. */
+:root,
+[data-theme="light"] {
+  --shadow-xs: 0 1px 2px oklch(0.225 0.011 250 / 0.06);
+  --shadow-sm: 0 1px 2px oklch(0.225 0.011 250 / 0.05), 0 2px 6px oklch(0.225 0.011 250 / 0.05);
+  --shadow-md: 0 2px 4px oklch(0.225 0.011 250 / 0.05), 0 8px 20px oklch(0.225 0.011 250 / 0.08);
+  --shadow-lg: 0 4px 8px oklch(0.225 0.011 250 / 0.05), 0 20px 44px oklch(0.225 0.011 250 / 0.11);
+  --shadow-accent: 0 2px 10px oklch(0.620 0.140 240 / 0.28);
+}
+
+[data-theme="dark"] {
+  --shadow-xs: 0 1px 2px oklch(0 0 0 / 0.4);
+  --shadow-sm: 0 1px 3px oklch(0 0 0 / 0.5);
+  --shadow-md: 0 4px 14px oklch(0 0 0 / 0.55);
+  --shadow-lg: 0 12px 36px oklch(0 0 0 / 0.6);
+  --shadow-accent: 0 2px 14px oklch(0.720 0.110 240 / 0.35);
+}

@@ -1,0 +1,91 @@
+/* Base layer — resets, document defaults, shared primitives.
+   Everything reads from the semantic aliases in tokens/colors.css. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--surface-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: var(--leading-normal);
+  letter-spacing: var(--tracking-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 { margin: 0; font-weight: var(--weight-semibold); }
+p { margin: 0; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+img, svg { display: block; max-width: 100%; }
+
+/* Display voice — Elms Sans ExtraBold. Only at 20px and up. */
+.display {
+  font-family: var(--font-display);
+  font-weight: var(--weight-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--leading-tight);
+}
+.display-md { font-family: var(--font-display); font-weight: var(--weight-display); letter-spacing: var(--tracking-tight); line-height: var(--leading-snug); }
+
+/* Mono label — the system's connective tissue: kickers, table heads,
+   metadata, process ids. Always uppercase, always tracked out. */
+.label {
+  font-family: var(--font-mono);
+  font-size: var(--text-2xs);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+}
+.mono { font-family: var(--font-mono); font-variant-ligatures: none; }
+.measure { max-width: var(--measure); }
+.muted { color: var(--text-secondary); }
+.faint { color: var(--text-tertiary); }
+
+a {
+  color: var(--text-accent);
+  text-decoration-color: color-mix(in oklch, currentColor 35%, transparent);
+  text-underline-offset: 3px;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+a:hover { color: var(--accent-hover); text-decoration-color: currentColor; }
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+::selection { background: var(--accent-quiet); color: var(--text-primary); }
+
+/* The cascade rule — the brand's one decorative divider. Three stepped
+   dashes resolving into one. Use sparingly: section breaks, hero kickers. */
+.casc-rule {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 2px;
+}
+.casc-rule::before,
+.casc-rule::after,
+.casc-rule > i {
+  content: "";
+  display: block;
+  height: 2px;
+  background: currentColor;
+  border-radius: 1px;
+}
+.casc-rule::before { width: 10px; opacity: 0.3; }
+.casc-rule > i     { width: 6px;  opacity: 0.55; }
+.casc-rule::after  { width: 28px; opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
